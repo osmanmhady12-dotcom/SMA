@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مدرسة الأرقم بن أبي الأرقم | تعليم .. بناء .. مستقبل أفضل</title>
+  <meta name="description" content="مدرسة الأرقم بن أبي الأرقم: المرحلة الابتدائية والمتوسطة والثانوية. نعلّم النشء علماً يستبينون به سبل الحياة، وقبل العلم أخلاق.">
+  <meta name="theme-color" content="#0f2a78">
+  <link rel="icon" href="logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!-- شعار بديل يظهر تلقائياً إذا لم يوجد logo.png بجانب الملف -->
+  <script>
+    var FB = "data:image/svg+xml;utf8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><path d="M8 6h84v50c0 22-26 34-42 40C34 90 8 78 8 56z" fill="#0f2a78" stroke="#f2b61c" stroke-width="4"/><path d="M50 20 22 33l28 13 28-13z" fill="#f2b61c"/><path d="M34 44v13c8 8 24 8 32 0V44l-16 7z" fill="#f2b61c"/><path d="M20 70q15-8 30 0 15-8 30 0v8q-15-8-30 0-15-8-30 0z" fill="#fff"/></svg>');
+  </script>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Cairo', 'system-ui', 'sans-serif'] },
+          colors: {
+            royal: { 50:'#eef3ff', 100:'#dbe6ff', 600:'#1b46b8', 700:'#143a9e', 800:'#0f2a78', 900:'#0a1d57' },
+            gold:  { 300:'#fbdc7b', 400:'#f7c948', 500:'#f2b61c', 600:'#d79a07' },
+            cream: { 50:'#fffaf0', 100:'#fbf3df', 200:'#f3e6c4' }
+          },
+          boxShadow: {
+            soft: '0 10px 30px -12px rgba(15,42,120,.35)',
+            card: '0 18px 40px -18px rgba(15,42,120,.45)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Cairo', system-ui, sans-serif; background: #fffdf8; color: #14224f; }
+    section[id], header[id] { scroll-margin-top: 88px; }
+    .ic { display: inline-flex; width: 1.25em; height: 1.25em; flex: none; }
+    .ic svg { width: 100%; height: 100%; }
+    .hero-bg {
+      background:
+        radial-gradient(circle at 15% 20%, rgba(247,201,72,.22), transparent 38%),
+        radial-gradient(circle at 90% 80%, rgba(255,255,255,.10), transparent 40%),
+        linear-gradient(135deg, #0a1d57 0%, #0f2a78 45%, #1b46b8 100%);
+    }
+    .dots {
+      background-image: radial-gradient(rgba(255,255,255,.14) 1.5px, transparent 1.5px);
+      background-size: 22px 22px;
+    }
+    .gold-line { background: linear-gradient(90deg, transparent, #f2b61c, transparent); height: 3px; }
+    .card-lift { transition: transform .25s ease, box-shadow .25s ease; }
+    .card-lift:hover { transform: translateY(-6px); box-shadow: 0 24px 44px -18px rgba(15,42,120,.5); }
+    .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.show { opacity: 1; transform: none; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+    .field {
+      width: 100%; border: 2px solid #dbe6ff; background: #fff; border-radius: .9rem;
+      padding: .75rem 1rem; font: inherit; color: #14224f; outline: none; transition: border-color .2s, box-shadow .2s;
+    }
+    .field:focus { border-color: #f2b61c; box-shadow: 0 0 0 4px rgba(242,182,28,.25); }
+    .nav-link { position: relative; padding: .25rem 0; font-weight: 700; color: #0f2a78; }
+    .nav-link::after { content:''; position:absolute; inset-inline: 0; bottom:-4px; height:3px; border-radius:3px; background:#f2b61c; transform: scaleX(0); transition: transform .25s; }
+    .nav-link:hover::after, .nav-link.active::after { transform: scaleX(1); }
+  </style>
+</head>
+
+<body class="antialiased">
+
+  <!-- ================= الشريط العلوي ================= -->
+  <div class="bg-royal-900 text-white text-sm">
+    <div class="max-w-7xl mx-auto px-4 py-2 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex flex-wrap items-center gap-x-5 gap-y-1">
+        <a href="tel:0909187104" class="flex items-center gap-2 hover:text-gold-400 transition">
+          <span class="ic text-gold-400" data-i="phone"></span><span dir="ltr">0909187104</span>
+        </a>
+        <a href="tel:0128553831" class="flex items-center gap-2 hover:text-gold-400 transition">
+          <span class="ic text-gold-400" data-i="phone"></span><span dir="ltr">0128553831</span>
+        </a>
+      </div>
+      <a href="#contact" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-royal-900 font-extrabold rounded-full px-4 py-1 transition">
+        <span class="ic" data-i="edit"></span> سجّل الآن
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= الهيدر والقائمة ================= -->
+  <header id="top" class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b-4 border-gold-500 shadow-soft">
+    <div class="max-w-7xl mx-auto px-4 h-20 flex items-center justify-between gap-4">
+      <a href="#home" class="flex items-center gap-3 shrink-0">
+        <img src="logo.png" onerror="this.onerror=null;this.src=FB" alt="شعار مدرسة الأرقم بن أبي الأرقم" class="h-14 w-auto object-contain">
+        <div class="leading-tight">
+          <div class="text-lg sm:text-xl font-black text-royal-800">الأرقم بن أبي الأرقم</div>
+          <div class="text-[11px] sm:text-xs font-bold text-gold-600">تعليم .. بناء .. مستقبل أفضل</div>
+        </div>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-7" aria-label="القائمة الرئيسية">
+        <a class="nav-link" href="#home">الرئيسية</a>
+        <a class="nav-link" href="#stages">المراحل الدراسية</a>
+        <a class="nav-link" href="#why">لماذا مدرستنا</a>
+        <a class="nav-link" href="#stats">إنجازاتنا</a>
+        <a class="nav-link" href="#news">أخبار وأنشطة</a>
+        <a class="nav-link" href="#contact">تواصل معنا</a>
+      </nav>
+
+      <div class="flex items-center gap-2">
+        <a href="#contact" class="hidden sm:inline-flex items-center gap-2 bg-royal-800 hover:bg-royal-700 text-white font-extrabold rounded-full px-5 py-2.5 shadow-soft transition">
+          <span class="ic text-gold-400" data-i="cap"></span> التسجيل والقبول
+        </a>
+        <button id="menuBtn" class="lg:hidden w-11 h-11 grid place-items-center rounded-xl bg-royal-50 text-royal-800" aria-label="فتح القائمة" aria-expanded="false" aria-controls="mobileMenu">
+          <span class="ic text-2xl" data-i="menu"></span>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden lg:hidden border-t border-royal-100 bg-white">
+      <nav class="max-w-7xl mx-auto px-4 py-3 grid gap-1 font-bold text-royal-800" aria-label="قائمة الجوال">
+        <a class="py-3 px-3 rounded-lg hover:bg-royal-50" href="#home">الرئيسية</a>
+        <a class="py-3 px-3 rounded-lg hover:bg-royal-50" href="#stages">المراحل الدراسية</a>
+        <a class="py-3 px-3 rounded-lg hover:bg-royal-50" href="#why">لماذا مدرستنا</a>
+        <a class="py-3 px-3 rounded-lg hover:bg-royal-50" href="#stats">إنجازاتنا</a>
+        <a class="py-3 px-3 rounded-lg hover:bg-royal-50" href="#news">أخبار وأنشطة</a>
+        <a class="py-3 px-3 rounded-lg hover:bg-royal-50" href="#contact">تواصل معنا</a>
+        <a class="mt-2 text-center py-3 rounded-xl bg-gold-500 text-royal-900 font-extrabold" href="#contact">التسجيل والقبول</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= البانر الرئيسي ================= -->
+    <section id="home" class="hero-bg relative overflow-hidden text-white">
+      <div class="dots absolute inset-0 opacity-60"></div>
+      <div class="relative max-w-7xl mx-auto px-4 py-16 md:py-24 grid lg:grid-cols-2 gap-12 items-center">
+        <div class="reveal">
+          <span class="inline-flex items-center gap-2 bg-white/10 border border-white/20 rounded-full px-4 py-1.5 text-sm font-bold text-gold-300">
+            <span class="ic" data-i="star"></span> التسجيل مفتوح للعام الدراسي الجديد
+          </span>
+          <h1 class="mt-5 text-4xl sm:text-5xl lg:text-6xl font-black leading-[1.25]">
+            مدرسة <span class="text-gold-400">الأرقم بن أبي الأرقم</span>
+          </h1>
+          <p class="mt-3 text-2xl sm:text-3xl font-extrabold text-gold-300">تعليم .. بناء .. مستقبل أفضل</p>
+
+          <blockquote class="mt-7 border-s-4 border-gold-500 ps-5 text-lg sm:text-xl leading-loose text-white/90 font-semibold">
+            وعلِّم النشء علماً يستبينون به سبل الحياة،<br>وقبل العلم أخلاق.
+          </blockquote>
+
+          <div class="mt-9 flex flex-wrap gap-3">
+            <a href="#contact" class="inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-royal-900 font-black rounded-full px-8 py-3.5 text-lg shadow-card transition">
+              <span class="ic" data-i="edit"></span> سجّل الآن
+            </a>
+            <a data-wa="مرحباً، أرغب في الاستفسار عن التسجيل في مدرسة الأرقم بن أبي الأرقم" target="_blank" rel="noopener"
+               class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 border border-white/30 font-extrabold rounded-full px-8 py-3.5 text-lg transition">
+              <span class="ic" data-i="chat"></span> تواصل عبر واتساب
+            </a>
+          </div>
+        </div>
+
+        <div class="reveal relative flex justify-center">
+          <div class="absolute w-72 h-72 sm:w-96 sm:h-96 rounded-full bg-gold-500/25 blur-3xl"></div>
+          <div class="relative bg-white rounded-[2rem] p-8 sm:p-10 shadow-card border-b-8 border-gold-500 max-w-sm w-full text-center">
+            <img src="logo.png" onerror="this.onerror=null;this.src=FB" alt="شعار المدرسة" class="mx-auto h-40 sm:h-48 w-auto object-contain">
+            <div class="mt-5 text-2xl font-black text-royal-800">الأرقم بن أبي الأرقم</div>
+            <div class="gold-line my-4"></div>
+            <div class="flex justify-center gap-2 text-sm font-extrabold">
+              <span class="bg-royal-50 text-royal-800 rounded-full px-3 py-1">ابتدائي</span>
+              <span class="bg-royal-50 text-royal-800 rounded-full px-3 py-1">متوسط</span>
+              <span class="bg-royal-50 text-royal-800 rounded-full px-3 py-1">ثانوي</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <svg class="relative block w-full h-10 sm:h-16 text-cream-50" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+        <path fill="currentColor" d="M0 40C240 80 480 0 720 30s480 50 720 0v50H0z"/>
+      </svg>
+    </section>
+
+    <!-- ================= المراحل الدراسية ================= -->
+    <section id="stages" class="bg-cream-50 py-16 md:py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <h2 class="text-3xl sm:text-4xl font-black text-royal-800">المراحل الدراسية</h2>
+          <div class="gold-line w-40 mx-auto mt-3"></div>
+          <p class="mt-4 text-lg text-royal-800/80 font-semibold">رحلة تعليمية متكاملة تبدأ من الابتدائية وتنتهي بالثانوية، يحرسها الخلق قبل العلم.</p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <article class="reveal card-lift bg-white rounded-3xl p-7 text-center shadow-soft border-t-8 border-royal-800">
+            <div class="mx-auto w-20 h-20 rounded-2xl bg-royal-50 text-royal-800 grid place-items-center text-4xl"><span class="ic" data-i="pencil"></span></div>
+            <h3 class="mt-5 text-2xl font-black text-royal-800">المرحلة الابتدائية</h3>
+            <p class="mt-2 text-royal-800/75 font-semibold leading-relaxed">بداية راسخة: مهارات القراءة والكتابة والحساب، وغرس الأخلاق الحميدة منذ الصغر.</p>
+          </article>
+          <article class="reveal card-lift bg-white rounded-3xl p-7 text-center shadow-soft border-t-8 border-gold-500">
+            <div class="mx-auto w-20 h-20 rounded-2xl bg-gold-400/25 text-gold-600 grid place-items-center text-4xl"><span class="ic" data-i="book"></span></div>
+            <h3 class="mt-5 text-2xl font-black text-royal-800">المرحلة المتوسطة</h3>
+            <p class="mt-2 text-royal-800/75 font-semibold leading-relaxed">بناء المعرفة وتنمية التفكير، وصقل الشخصية في مرحلة التكوين.</p>
+          </article>
+          <article class="reveal card-lift bg-white rounded-3xl p-7 text-center shadow-soft border-t-8 border-royal-800">
+            <div class="mx-auto w-20 h-20 rounded-2xl bg-royal-50 text-royal-800 grid place-items-center text-4xl"><span class="ic" data-i="cap"></span></div>
+            <h3 class="mt-5 text-2xl font-black text-royal-800">المرحلة الثانوية</h3>
+            <p class="mt-2 text-royal-800/75 font-semibold leading-relaxed">الإعداد للجامعة والحياة بعلم متين وطموح عالٍ ومسؤولية.</p>
+          </article>
+          <article class="reveal card-lift rounded-3xl p-7 text-center shadow-card bg-gradient-to-br from-royal-900 to-royal-700 text-white border-t-8 border-gold-500">
+            <div class="mx-auto w-20 h-20 rounded-2xl bg-white/10 text-gold-400 grid place-items-center text-4xl"><span class="ic" data-i="userplus"></span></div>
+            <h3 class="mt-5 text-2xl font-black">التسجيل والقبول</h3>
+            <p class="mt-2 text-white/85 font-semibold leading-relaxed">باب القبول مفتوح لجميع المراحل. سجّل ابنك أو ابنتك الآن.</p>
+            <a href="#contact" class="mt-5 inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-royal-900 font-black rounded-full px-6 py-2.5 transition">
+              سجّل الآن <span class="ic" data-i="arrow"></span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= لماذا مدرستنا ================= -->
+    <section id="why" class="bg-white py-16 md:py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <h2 class="text-3xl sm:text-4xl font-black text-royal-800">لماذا مدرستنا؟</h2>
+          <div class="gold-line w-40 mx-auto mt-3"></div>
+          <p class="mt-4 text-lg text-royal-800/80 font-semibold">معاً .. نصنع الفرق.</p>
+        </div>
+
+        <div class="mt-12 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="reveal card-lift flex gap-4 bg-cream-50 rounded-2xl p-6 border border-cream-200">
+            <div class="w-14 h-14 shrink-0 rounded-xl bg-royal-800 text-gold-400 grid place-items-center text-2xl"><span class="ic" data-i="award"></span></div>
+            <div><h3 class="text-xl font-black text-royal-800">تعليم متميز</h3><p class="mt-1 text-royal-800/75 font-semibold leading-relaxed">منهج واضح وطرق تدريس تجعل التعلّم فهماً وإتقاناً لا حفظاً فحسب.</p></div>
+          </div>
+          <div class="reveal card-lift flex gap-4 bg-cream-50 rounded-2xl p-6 border border-cream-200">
+            <div class="w-14 h-14 shrink-0 rounded-xl bg-royal-800 text-gold-400 grid place-items-center text-2xl"><span class="ic" data-i="bulb"></span></div>
+            <div><h3 class="text-xl font-black text-royal-800">بيئة محفّزة</h3><p class="mt-1 text-royal-800/75 font-semibold leading-relaxed">أجواء آمنة ومشجعة تُطلق طاقات الطالب وتُنمّي حبّه للعلم.</p></div>
+          </div>
+          <div class="reveal card-lift flex gap-4 bg-cream-50 rounded-2xl p-6 border border-cream-200">
+            <div class="w-14 h-14 shrink-0 rounded-xl bg-royal-800 text-gold-400 grid place-items-center text-2xl"><span class="ic" data-i="heart"></span></div>
+            <div><h3 class="text-xl font-black text-royal-800">الأخلاق قبل العلم</h3><p class="mt-1 text-royal-800/75 font-semibold leading-relaxed">نربّي على القيم والسلوك القويم، فهما أساس كل علم نافع.</p></div>
+          </div>
+          <div class="reveal card-lift flex gap-4 bg-cream-50 rounded-2xl p-6 border border-cream-200">
+            <div class="w-14 h-14 shrink-0 rounded-xl bg-royal-800 text-gold-400 grid place-items-center text-2xl"><span class="ic" data-i="star"></span></div>
+            <div><h3 class="text-xl font-black text-royal-800">جيل طموح</h3><p class="mt-1 text-royal-800/75 font-semibold leading-relaxed">نبني طلاباً يحلمون بمستقبل أفضل ويعملون على تحقيقه بثقة.</p></div>
+          </div>
+          <div class="reveal card-lift flex gap-4 bg-cream-50 rounded-2xl p-6 border border-cream-200">
+            <div class="w-14 h-14 shrink-0 rounded-xl bg-royal-800 text-gold-400 grid place-items-center text-2xl"><span class="ic" data-i="layers"></span></div>
+            <div><h3 class="text-xl font-black text-royal-800">مراحل متكاملة</h3><p class="mt-1 text-royal-800/75 font-semibold leading-relaxed">من الابتدائي حتى الثانوي في مكان واحد، لمسيرة تعليمية متصلة.</p></div>
+          </div>
+          <div class="reveal card-lift flex gap-4 bg-cream-50 rounded-2xl p-6 border border-cream-200">
+            <div class="w-14 h-14 shrink-0 rounded-xl bg-royal-800 text-gold-400 grid place-items-center text-2xl"><span class="ic" data-i="users"></span></div>
+            <div><h3 class="text-xl font-black text-royal-800">شراكة مع الأسرة</h3><p class="mt-1 text-royal-800/75 font-semibold leading-relaxed">تواصل مباشر وسريع مع أولياء الأمور عبر الهاتف والواتساب.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= شريط الإحصائيات ================= -->
+    <!-- ⚠️ الأرقام أدناه (ما عدا المراحل الدراسية) أرقام نموذجية: عدّلها من مصفوفة STATS في آخر الملف -->
+    <section id="stats" class="hero-bg relative text-white">
+      <div class="dots absolute inset-0 opacity-50"></div>
+      <div class="relative max-w-7xl mx-auto px-4 py-12 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center" id="statsGrid"></div>
+    </section>
+
+    <!-- ================= أخبار وأنشطة المدرسة ================= -->
+    <section id="news" class="bg-cream-50 py-16 md:py-20">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <h2 class="text-3xl sm:text-4xl font-black text-royal-800">أخبار وأنشطة المدرسة</h2>
+          <div class="gold-line w-40 mx-auto mt-3"></div>
+        </div>
+
+        <div class="mt-12 grid md:grid-cols-3 gap-6">
+          <article class="reveal card-lift bg-white rounded-3xl overflow-hidden shadow-soft">
+            <div class="h-44 hero-bg grid place-items-center text-gold-400 text-6xl"><span class="ic" data-i="calendar"></span></div>
+            <div class="p-6">
+              <span class="text-xs font-extrabold bg-gold-400/30 text-gold-600 rounded-full px-3 py-1">إعلان</span>
+              <h3 class="mt-3 text-xl font-black text-royal-800">التسجيل مفتوح للعام الدراسي الجديد</h3>
+              <p class="mt-2 text-royal-800/75 font-semibold leading-relaxed">نستقبل طلبات القبول للمراحل الابتدائية والمتوسطة والثانوية. تواصل معنا لحجز مقعد ابنك.</p>
+            </div>
+          </article>
+          <article class="reveal card-lift bg-white rounded-3xl overflow-hidden shadow-soft">
+            <div class="h-44 bg-gradient-to-br from-gold-500 to-gold-400 grid place-items-center text-royal-900 text-6xl"><span class="ic" data-i="users"></span></div>
+            <div class="p-6">
+              <span class="text-xs font-extrabold bg-royal-50 text-royal-700 rounded-full px-3 py-1">أنشطة</span>
+              <h3 class="mt-3 text-xl font-black text-royal-800">أنشطة وبرامج طلابية</h3>
+              <p class="mt-2 text-royal-800/75 font-semibold leading-relaxed">برامج ومسابقات تُنمّي المواهب وروح الفريق وتُعزّز الثقة بالنفس لدى طلابنا.</p>
+            </div>
+          </article>
+          <article class="reveal card-lift bg-white rounded-3xl overflow-hidden shadow-soft">
+            <div class="h-44 bg-gradient-to-br from-royal-700 to-royal-900 grid place-items-center text-gold-400 text-6xl"><span class="ic" data-i="heart"></span></div>
+            <div class="p-6">
+              <span class="text-xs font-extrabold bg-royal-50 text-royal-700 rounded-full px-3 py-1">قيم</span>
+              <h3 class="mt-3 text-xl font-black text-royal-800">غرس القيم والأخلاق</h3>
+              <p class="mt-2 text-royal-800/75 font-semibold leading-relaxed">لقاءات وفعاليات تربوية تجعل الخلق القويم جزءاً من يوم الطالب قبل أي درس.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= التواصل والتسجيل ================= -->
+    <section id="contact" class="bg-white py-16 md:py-20">
+      <div class="max-w-6xl mx-auto px-4">
+        <div class="text-center max-w-2xl mx-auto reveal">
+          <h2 class="text-3xl sm:text-4xl font-black text-royal-800">التسجيل والقبول</h2>
+          <div class="gold-line w-40 mx-auto mt-3"></div>
+          <p class="mt-4 text-lg text-royal-800/80 font-semibold">املأ البيانات وسنفتح لك محادثة واتساب جاهزة للتواصل مع إدارة المدرسة.</p>
+        </div>
+
+        <div class="mt-12 grid lg:grid-cols-5 gap-8 items-start">
+          <form id="regForm" class="reveal lg:col-span-3 bg-cream-50 border border-cream-200 rounded-3xl p-6 sm:p-8 shadow-soft grid gap-4" novalidate>
+            <div class="grid sm:grid-cols-2 gap-4">
+              <label class="grid gap-1.5 font-bold text-royal-800">اسم الطالب
+                <input class="field" name="student" required autocomplete="off" placeholder="الاسم الكامل">
+              </label>
+              <label class="grid gap-1.5 font-bold text-royal-800">رقم ولي الأمر
+                <input class="field" name="phone" type="tel" dir="ltr" required placeholder="09xxxxxxxx" inputmode="tel" style="text-align:right">
+              </label>
+            </div>
+            <label class="grid gap-1.5 font-bold text-royal-800">المرحلة المطلوبة
+              <select class="field" name="stage" required>
+                <option value="" disabled selected>اختر المرحلة</option>
+                <option>المرحلة الابتدائية</option>
+                <option>المرحلة المتوسطة</option>
+                <option>المرحلة الثانوية</option>
+              </select>
+            </label>
+            <label class="grid gap-1.5 font-bold text-royal-800">ملاحظات (اختياري)
+              <textarea class="field" name="note" rows="3" placeholder="أي استفسار أو معلومة تود إضافتها"></textarea>
+            </label>
+            <p id="formMsg" class="text-red-600 font-bold text-sm hidden" role="alert">يرجى تعبئة اسم الطالب ورقم ولي الأمر والمرحلة.</p>
+            <button type="submit" class="inline-flex items-center justify-center gap-2 bg-royal-800 hover:bg-royal-700 text-white font-black text-lg rounded-full px-8 py-3.5 shadow-card transition">
+              <span class="ic text-gold-400" data-i="chat"></span> إرسال طلب التسجيل عبر واتساب
+            </button>
+          </form>
+
+          <aside class="reveal lg:col-span-2 grid gap-4">
+            <a data-wa="مرحباً، أرغب في الاستفسار عن التسجيل في مدرسة الأرقم بن أبي الأرقم" target="_blank" rel="noopener"
+               class="card-lift flex items-center gap-4 bg-[#1faa59] text-white rounded-2xl p-5 shadow-soft">
+              <span class="ic text-4xl" data-i="chat"></span>
+              <div><div class="font-black text-lg">راسلنا على واتساب</div><div class="font-semibold text-white/90" dir="ltr">0909187104</div></div>
+            </a>
+            <a href="tel:0909187104" class="card-lift flex items-center gap-4 bg-royal-800 text-white rounded-2xl p-5 shadow-soft">
+              <span class="ic text-3xl text-gold-400" data-i="phone"></span>
+              <div><div class="font-black text-lg">اتصل بنا</div><div class="font-semibold text-white/90" dir="ltr">0909187104</div></div>
+            </a>
+            <a href="tel:0128553831" class="card-lift flex items-center gap-4 bg-white border-2 border-royal-100 text-royal-800 rounded-2xl p-5 shadow-soft">
+              <span class="ic text-3xl text-gold-600" data-i="phone"></span>
+              <div><div class="font-black text-lg">رقم آخر</div><div class="font-semibold" dir="ltr">0128553831</div></div>
+            </a>
+            <div class="flex items-center gap-4 bg-gold-400/25 text-royal-900 rounded-2xl p-5">
+              <span class="ic text-3xl text-gold-600" data-i="at"></span>
+              <div><div class="font-black text-lg">المعرّف</div><div class="font-bold" dir="ltr">@Osman2008eng</div></div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= الفوتر ================= -->
+  <footer class="bg-royal-900 text-white relative">
+    <div class="gold-line"></div>
+    <div class="max-w-7xl mx-auto px-4 py-14 grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <div>
+        <div class="flex items-center gap-3">
+          <img src="logo.png" onerror="this.onerror=null;this.src=FB" alt="شعار المدرسة" class="h-16 w-auto object-contain bg-white rounded-xl p-1.5">
+          <div class="font-black text-xl leading-tight">مدرسة<br><span class="text-gold-400">الأرقم بن أبي الأرقم</span></div>
+        </div>
+        <p class="mt-4 text-white/80 font-semibold leading-loose">وعلِّم النشء علماً يستبينون به سبل الحياة، وقبل العلم أخلاق.</p>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-black text-gold-400">روابط سريعة</h4>
+        <ul class="mt-4 grid gap-2 font-semibold text-white/85">
+          <li><a class="hover:text-gold-400 transition" href="#home">الرئيسية</a></li>
+          <li><a class="hover:text-gold-400 transition" href="#stages">المراحل الدراسية</a></li>
+          <li><a class="hover:text-gold-400 transition" href="#why">لماذا مدرستنا</a></li>
+          <li><a class="hover:text-gold-400 transition" href="#news">أخبار وأنشطة</a></li>
+          <li><a class="hover:text-gold-400 transition" href="#contact">التسجيل والقبول</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-black text-gold-400">بيانات التواصل</h4>
+        <ul class="mt-4 grid gap-3 font-semibold text-white/90">
+          <li><a href="tel:0909187104" class="flex items-center gap-3 hover:text-gold-400 transition"><span class="ic text-gold-400" data-i="phone"></span><span dir="ltr">0909187104</span></a></li>
+          <li><a href="tel:0128553831" class="flex items-center gap-3 hover:text-gold-400 transition"><span class="ic text-gold-400" data-i="phone"></span><span dir="ltr">0128553831</span></a></li>
+          <li class="flex items-center gap-3"><span class="ic text-gold-400" data-i="at"></span><span dir="ltr">@Osman2008eng</span></li>
+          <li><a data-wa="مرحباً، أرغب في الاستفسار" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-[#1faa59] hover:brightness-110 rounded-full px-5 py-2 font-extrabold transition"><span class="ic" data-i="chat"></span> واتساب</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-black text-gold-400">موقع المدرسة</h4>
+        <div id="mapBox" class="mt-4 rounded-2xl overflow-hidden border-2 border-white/15 bg-royal-800 aspect-[4/3] grid place-items-center text-center">
+          <div class="px-4 text-white/80 font-bold"><span class="ic text-4xl text-gold-400" data-i="pin"></span><div class="mt-2">موقع المدرسة على الخريطة قريباً</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="border-t border-white/10 py-5 text-center text-sm text-white/70 font-semibold">
+      © <span id="year"></span> مدرسة الأرقم بن أبي الأرقم — جميع الحقوق محفوظة
+    </div>
+  </footer>
+
+  <a data-wa="مرحباً، أرغب في الاستفسار عن مدرسة الأرقم بن أبي الأرقم" target="_blank" rel="noopener" aria-label="واتساب"
+     class="fixed bottom-5 start-5 z-40 w-14 h-14 rounded-full bg-[#1faa59] text-white grid place-items-center shadow-card hover:scale-105 transition text-3xl">
+    <span class="ic" data-i="chat"></span>
+  </a>
+
+  <script>
+    /* ====================== الإعدادات (عدّل من هنا) ====================== */
+    const CONFIG = {
+      whatsapp: '249909187104',   // رقم واتساب بالصيغة الدولية بدون + (السودان 249). تأكد أنه الرقم المفعّل عليه واتساب
+      mapEmbed: ''                // ضع هنا رابط Google Maps Embed (قيمة src داخل iframe) ليظهر في الفوتر
+    };
+    // ⚠️ أرقام نموذجية — استبدلها ببيانات المدرسة الحقيقية. القيمة التي تضعها null يتم إخفاؤها.
+    const STATS = [
+      { value: 3,   suffix: '',  label: 'مراحل دراسية',      icon: 'cap'   },
+      { value: 500, suffix: '+', label: 'طالب وطالبة',       icon: 'users' },
+      { value: 40,  suffix: '+', label: 'معلم ومعلمة',       icon: 'book'  },
+      { value: 10,  suffix: '+', label: 'سنوات من العطاء',   icon: 'award' }
+    ];
+
+    /* ====================== الأيقونات ====================== */
+    const P = {
+      phone:'<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/>',
+      pin:'<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/>',
+      menu:'<path d="M3 12h18M3 6h18M3 18h18"/>',
+      book:'<path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/>',
+      cap:'<path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/>',
+      users:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+      heart:'<path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>',
+      star:'<path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/>',
+      bulb:'<path d="M9 18h6M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2V18h6v-1.3c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/>',
+      award:'<circle cx="12" cy="8" r="7"/><path d="M8.21 13.89 7 23l5-3 5 3-1.21-9.12"/>',
+      layers:'<path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/>',
+      chat:'<path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8z"/>',
+      at:'<circle cx="12" cy="12" r="4"/><path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-3.92 7.94"/>',
+      arrow:'<path d="M19 12H5M12 19l-7-7 7-7"/>',
+      calendar:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>',
+      pencil:'<path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+      edit:'<path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.12 2.12 0 0 1 3 3L12 15l-4 1 1-4z"/>',
+      userplus:'<path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/>'
+    };
+    const icon = n => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${P[n]||''}</svg>`;
+    document.querySelectorAll('[data-i]').forEach(el => el.innerHTML = icon(el.dataset.i));
+
+    /* ====================== روابط واتساب ====================== */
+    const waLink = txt => `https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(txt)}`;
+    document.querySelectorAll('a[data-wa]').forEach(a => a.href = waLink(a.dataset.wa));
+
+    /* ====================== الإحصائيات ====================== */
+    const grid = document.getElementById('statsGrid');
+    STATS.filter(s => s.value != null).forEach(s => {
+      grid.insertAdjacentHTML('beforeend', `
+        <div class="reveal">
+          <div class="mx-auto w-14 h-14 rounded-2xl bg-white/10 text-gold-400 grid place-items-center text-3xl"><span class="ic">${icon(s.icon)}</span></div>
+          <div class="mt-3 text-4xl sm:text-5xl font-black text-gold-400"><span data-count="${s.value}">0</span>${s.suffix}</div>
+          <div class="mt-1 text-lg font-bold text-white/90">${s.label}</div>
+        </div>`);
+    });
+    const countUp = el => {
+      const end = +el.dataset.count, t0 = performance.now(), dur = 1400;
+      const step = t => { const p = Math.min((t - t0) / dur, 1); el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    };
+
+    /* ====================== ظهور العناصر عند التمرير ====================== */
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('show');
+      e.target.querySelectorAll('[data-count]').forEach(countUp);
+      io.unobserve(e.target);
+    }), { threshold: .15 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    /* ====================== القائمة ====================== */
+    const btn = document.getElementById('menuBtn'), menu = document.getElementById('mobileMenu');
+    btn.addEventListener('click', () => {
+      const open = menu.classList.toggle('hidden') === false;
+      btn.setAttribute('aria-expanded', open);
+    });
+    menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { menu.classList.add('hidden'); btn.setAttribute('aria-expanded', false); }));
+
+    // تمييز الرابط النشط أثناء التمرير
+    const links = [...document.querySelectorAll('nav.hidden a.nav-link')];
+    const secs = links.map(a => document.querySelector(a.getAttribute('href')));
+    addEventListener('scroll', () => {
+      const y = scrollY + 140; let cur = 0;
+      secs.forEach((s, i) => { if (s && s.offsetTop <= y) cur = i; });
+      links.forEach((a, i) => a.classList.toggle('active', i === cur));
+    }, { passive: true });
+
+    /* ====================== نموذج التسجيل → واتساب ====================== */
+    document.getElementById('regForm').addEventListener('submit', e => {
+      e.preventDefault();
+      const f = new FormData(e.target), msg = document.getElementById('formMsg');
+      const student = (f.get('student') || '').trim(), phone = (f.get('phone') || '').trim(), stage = f.get('stage');
+      if (!student || !phone || !stage) { msg.classList.remove('hidden'); return; }
+      msg.classList.add('hidden');
+      const note = (f.get('note') || '').trim();
+      const text = `السلام عليكم، أرغب في تسجيل طالب في مدرسة الأرقم بن أبي الأرقم.\nاسم الطالب: ${student}\nالمرحلة: ${stage}\nرقم ولي الأمر: ${phone}` + (note ? `\nملاحظات: ${note}` : '');
+      window.open(waLink(text), '_blank', 'noopener');
+    });
+
+    /* ====================== الخريطة والسنة ====================== */
+    if (CONFIG.mapEmbed) {
+      const box = document.getElementById('mapBox');
+      box.innerHTML = `<iframe src="${CONFIG.mapEmbed}" class="w-full h-full border-0" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="موقع المدرسة"></iframe>`;
+    }
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
